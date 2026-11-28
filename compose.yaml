@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: booths
+      POSTGRES_USER: booths
+      POSTGRES_PASSWORD: booths_local_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - booths-data:/var/lib/postgresql/data
+
+volumes:
+  booths-data:

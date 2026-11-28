@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: booths-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/booths}
+    username: ${DB_USER:booths}
+    password: ${DB_PASSWORD:booths_local_password}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+server:
+  port: 8080
