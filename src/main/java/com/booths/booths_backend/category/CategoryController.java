@@ -21,7 +21,7 @@ public class CategoryController {
 
     @GetMapping
     public List<CategoryResponse> getCategories(Locale locale) {
-        return categoryRepository.findAllByOrderBySortOrderAsc().stream()
+        return categoryRepository.findAllIndDisplatOrder().stream()
         .map(category -> CategoryResponse.from(category, locale))
         .toList();
     }

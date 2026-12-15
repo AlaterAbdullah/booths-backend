@@ -13,8 +13,7 @@ public class Category {
 
     @Id
     private UUID id;
-    private 
-    String slug;
+    private String slug;
     private String nameEn;
     private String nameAr;
     private String icon;
